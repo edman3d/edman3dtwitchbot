@@ -1,0 +1,10 @@
+{
+    "accessToken": "bf5585910s6ennyhgnlp2rwclayc8t",
+    "refreshToken": "6z0fx6ypw44sikq5o5g7ipijr4vt27llfgfewa9qiufm7da4yc",
+    "scope": [
+        "chat:edit",
+        "chat:read"
+    ],
+    "expiresIn": 14342,
+    "obtainmentTimestamp": 1761826166106
+}
